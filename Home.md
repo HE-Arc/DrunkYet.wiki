@@ -2,6 +2,7 @@
 
 Technologie d'interaction – Développement Web - Cahier des charges
 
+![](https://github.com/HE-Arc/DrunkYet/blob/master/wiki-ressource/logo.png)
 
 # Introduction
 
