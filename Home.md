@@ -36,12 +36,4 @@ Utilisation de Push Notification pour indiquer à l&#39;utilisateur lorsqu&#39;i
 
 ## Interface mobiles
 
-### Page d&#39;accueil
-
-### Page de login
-
-### Page d&#39;ajouts de consommation
-
-### Page d&#39;ajouts de boisson
-
-### Affichage de l&#39;alcoolémie
+![](https://github.com/HE-Arc/DrunkYet/blob/master/wiki-ressource/mockups.png)
