@@ -20,7 +20,7 @@ La vitesse d’élimination varie entre 0.10 *g/litre de sang /heure* et 0.25 *g
 
 Le pic intervient au bout d’une demie heure à jeun.
 
-![](http://mathurl.com/y7xttoqk.png) , où *t* est le temps depuis la consommation exprimé en secondes 
+![](http://mathurl.com/y8yesxxk.png) , où *t* est le temps depuis la consommation exprimé en secondes 
 
 ## Consommations multiples
 On peut donc exprimer le taux d’alcoolémie total d’une personne par :
