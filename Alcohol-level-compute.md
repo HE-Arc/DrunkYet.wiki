@@ -22,6 +22,12 @@ Le pic intervient au bout d’une demie heure à jeun.
 
 ![](http://mathurl.com/y8yesxxk.png) , où *t* est le temps depuis la consommation exprimé en secondes 
 
+### Erreurs dans l'évolution avec le temps
+
+La fonction ci-dessus est juste. Mais, elle s'applique à toutes les consommations à leur que la diminution de l'alcoolémie est fixe. En d'autre terme, la diminution d'alcoolémie ce fait que sur une boisson alors que là il le fait sur toutes les boissons. 
+
+Ceci est corrigé dans l'algorithme en calculant le taux d'alcoolémie d'une boisson que si l'alcoolémie totale de toutes celles consommées avant est à 0.
+
 ## Consommations multiples
 On peut donc exprimer le taux d’alcoolémie total d’une personne par :
 
