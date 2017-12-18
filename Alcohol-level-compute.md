@@ -24,7 +24,7 @@ Le pic intervient au bout d’une demie heure à jeun.
 
 ### Erreurs dans l'évolution avec le temps
 
-La fonction ci-dessus est juste. Mais, elle s'applique à toutes les consommations à leur que la diminution de l'alcoolémie est fixe. En d'autres termes, la diminution d'alcoolémie se fait que sur une boisson alors que là il le fait sur toutes les boissons. 
+La fonction ci-dessus est juste. Mais, elle s'applique à toutes les consommations alors que la diminution de l'alcoolémie est fixe. En d'autres termes, la diminution d'alcoolémie se fait que sur une boisson alors que là il le fait sur toutes les boissons. 
 
 Ceci est corrigé dans l'algorithme en calculant le taux d'alcoolémie d'une boisson que si l'alcoolémie totale de toutes celles consommées avant est à 0.
 
