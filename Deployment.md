@@ -68,7 +68,7 @@ DB_HOST=mysql
 DB_PORT=3306
 DB_DATABASE=drunkyet
 DB_USERNAME=drunkyet
-DB_PASSWORD=svraygYrOlnz
+DB_PASSWORD=PASSWORD
 ```
 
 ### Configuration du serveur mail
