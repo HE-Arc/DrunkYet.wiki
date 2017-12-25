@@ -9,7 +9,7 @@ DrunkYet est un site web permettant d'estimer son niveau d'alcoolémie. Il se ba
 * [Modèle de données](https://github.com/HE-Arc/DrunkYet/wiki/Diagram)
 * [Calcul du taux d'alcoolémie](https://github.com/HE-Arc/DrunkYet/wiki/Alcohol-level-compute)
 * [Utilisateurs invités](https://github.com/HE-Arc/DrunkYet/wiki/guest)
-* [Déploiement](https://github.com/HE-Arc/DrunkYet/wiki/deployement)
+* [Déploiement](https://github.com/HE-Arc/DrunkYet/wiki/Deployment)
 
 ## Annexes
 * [Cahier des charges](https://github.com/HE-Arc/DrunkYet/wiki/Functional-specification)
